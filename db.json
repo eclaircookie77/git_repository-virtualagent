@@ -1,9 +1,11 @@
-customerId: [
+orderId: [
         {
             "id": "1234",
-            "cid": "0A9eJgjzRGe0pgOiPrZS9w",
-            "name": "아리시스",
+            "product_name": "운동화",
+            "product_size": "270",    
+            "product_price": "135,000",
             "address": "서울특별시 금천구 가산디지털1로 145 에이스하이엔드타워 3차 1102호"
         }
     ]   
     
+
